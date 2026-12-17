@@ -1,0 +1,141 @@
+.App {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 30px;
+  }
+  
+  .page-title {
+    color: #329ac4;
+    font-size: 48px;
+    text-align: center;
+    margin: 0 0 25px;
+  }
+  
+  .search-container {
+    width: 80%;
+    margin: 0 auto 50px;
+  }
+  
+  .search-container label {
+    display: block;
+    font-size: 16px;
+  }
+  
+  .search-container input {
+    width: 100%;
+    padding: 8px;
+    border: none;
+    border-bottom: 1px solid #cccccc;
+    outline: none;
+    text-align: center;
+    font-family: inherit;
+    font-size: 16px;
+  }
+  
+  .search-container input:focus {
+    border-bottom-color: #329ac4;
+  }
+  
+  .trip-card {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 40px;
+    align-items: flex-start;
+  }
+  
+  .trip-main-photo {
+    width: 32%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 25px;
+  }
+  
+  .trip-content {
+    flex: 1;
+    min-width: 0;
+  }
+  
+  .trip-title {
+    font-size: 24px;
+    margin: 0 0 5px;
+  }
+  
+  .trip-title a {
+    color: #333333;
+    text-decoration: none;
+  }
+  
+  .trip-title a:hover {
+    color: #329ac4;
+  }
+  
+  .trip-description {
+    font-size: 16px;
+    color: #777777;
+    margin: 0;
+    line-height: 1.5;
+  }
+  
+  .read-more {
+    color: #329ac4;
+    font-size: 16px;
+  }
+  
+  .trip-tags {
+    color: #777777;
+    font-size: 16px;
+    margin: 5px 0 15px;
+  }
+  
+  .trip-tag {
+    text-decoration: underline;
+    margin-right: 5px;
+    background: none;
+    border: none;
+    padding: 0;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+  }
+  
+  .trip-tag:hover {
+    color: #329ac4;
+  }
+  
+  .trip-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 15px;
+  }
+  
+  .trip-photos {
+    display: flex;
+    gap: 30px;
+  }
+  
+  .trip-photos img {
+    width: 95px;
+    height: 95px;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  
+  .copy-link-button {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    border: 1.5px solid #329ac4;
+    border-radius: 50%;
+    background-color: white;
+    color: #329ac4;
+    font-size: 24px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .copy-link-button:hover {
+    background-color: #e8f5fa;
+  }
