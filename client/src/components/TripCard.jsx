@@ -1,4 +1,4 @@
-function TripCard({ trip }) {
+function TripCard({ trip, onTagClick }) {
     return (
       <article className="trip-card">
         <img
@@ -41,7 +41,15 @@ function TripCard({ trip }) {
                   {index === trip.tags.length - 1 && index > 0
                     ? " และ "
                     : " "}
-                  <span className="trip-tag">{tag}</span>
+                  <button
+                    type="button"
+                    className="trip-tag"
+                    onClick={() => {
+                      onTagClick(tag);
+                    }}
+                  >
+                    {tag}
+                  </button>
                 </span>
               );
             })}

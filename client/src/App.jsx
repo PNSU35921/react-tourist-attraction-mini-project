@@ -8,6 +8,18 @@ function App() {
   const [trips, setTrips] = useState([]);
   const [search, setSearch] = useState("");
 
+  function handleTagClick(tag) {
+    setSearch((previousSearch) => {
+      const keywords = previousSearch.trim().split(/\s+/);
+
+      if (keywords.includes(tag)) {
+        return previousSearch;
+      }
+
+      return `${previousSearch.trim()} ${tag}`.trim();
+    });
+  }
+
   async function fetchTrips() {
     try {
       const data = await getTrips(search);
@@ -25,7 +37,7 @@ function App() {
     <div className="App">
       <h1 className="page-title">เที่ยวไหนดี</h1>
       <SearchBar search={search} setSearch={setSearch} />
-      <TripList trips={trips} />
+      <TripList trips={trips} onTagClick={handleTagClick} />
     </div>
   );
 }
