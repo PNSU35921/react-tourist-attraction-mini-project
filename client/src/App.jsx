@@ -6,10 +6,11 @@ import getTrips from "./services/tripApi";
 
 function App() {
   const [trips, setTrips] = useState([]);
+  const [search, setSearch] = useState("");
 
   async function fetchTrips() {
     try {
-      const data = await getTrips();
+      const data = await getTrips(search);
       setTrips(data);
     } catch (error) {
       console.log(error);
@@ -18,12 +19,12 @@ function App() {
 
   useEffect(() => {
     fetchTrips();
-  }, []);
+  }, [search]);
 
   return (
     <div className="App">
       <h1 className="page-title">เที่ยวไหนดี</h1>
-      <SearchBar />
+      <SearchBar search={search} setSearch={setSearch} />
       <TripList trips={trips} />
     </div>
   );
