@@ -102,6 +102,13 @@
     color: #329ac4;
   }
   
+  .trip-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 15px;
+  }
+  
   .trip-photos {
     display: flex;
     gap: 30px;
@@ -112,4 +119,23 @@
     height: 95px;
     object-fit: cover;
     border-radius: 10px;
+  }
+  
+  .copy-link-button {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    border: 1.5px solid #329ac4;
+    border-radius: 50%;
+    background-color: white;
+    color: #329ac4;
+    font-size: 24px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .copy-link-button:hover {
+    background-color: #e8f5fa;
   }
