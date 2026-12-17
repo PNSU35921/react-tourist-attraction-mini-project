@@ -35,7 +35,7 @@
   .search-container input:focus {
     border-bottom-color: #329ac4;
   }
-
+  
   .trip-card {
     display: flex;
     gap: 30px;
@@ -90,6 +90,16 @@
   .trip-tag {
     text-decoration: underline;
     margin-right: 5px;
+    background: none;
+    border: none;
+    padding: 0;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+  }
+  
+  .trip-tag:hover {
+    color: #329ac4;
   }
   
   .trip-photos {
